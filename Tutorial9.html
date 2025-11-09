@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tablas</title>
+    <style>
+        table,th,td{
+            border: 1px solid black;
+            border-collapse: collapse;
+        }
+    </style>
+</head>
+<body>
+    <h1>Tablas</h1>
+    <table style="border: 1px solid black;">
+        <tr>
+            <th>nombre</th>
+            <th>apellidos</th>
+            <th>edad</th>
+        </tr>
+        <tr>
+            <td>Rubén</td>
+            <td>Tercero</td>
+            <td>22</td>
+        </tr>
+        <tr>
+            <td>José Antonio</td>
+            <td>Tercero</td>
+            <td>60</td>
+        </tr>
+    </table>
+    <h1>Caption y RowSpan</h1>
+    <table>
+        <caption>telefonos</caption>
+        <tr>
+            <th>Nombre</th>
+            <th colspan="2">telefono</th>
+        </tr>
+        <tr>
+            <td>Elon Musk</td>
+            <td>3874843</td>
+            <td>3874843</td>
+        </tr>
+    </table>
+    <h1>RowSpan</h1>
+    <table>
+        <tr>
+            <th>Tercero</th>
+            <td>Rubén</td>
+        </tr>
+        <tr>
+            <th rowspan="2">Telefono</th>
+            <td>3874843</td>
+        </tr>
+        <tr>
+            <td>3874843</td>
+        </tr>
+    </table>
+    <h1>Propiedads por columnas</h1>
+    <table>
+        <colgroup>
+            <col style="background-color:red ;">
+            <col style="background-color:yellow ;">
+            <col style="background-color:green ;">
+        </colgroup>
+        <tr>
+            <th>ISBN</th>
+            <th>Titulo</th>
+            <th>Precio</th>
+        </tr>
+        <tr>
+            <td>49823227</td>
+            <td>empezando html</td>
+            <td>53$</td>
+        </tr>
+        <tr>
+            <td>23487252</td>
+            <td>Intro a CSS</td>
+            <td>49$</td>
+        </tr>
+    </table>
+</body>
+</html>
